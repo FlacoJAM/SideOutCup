@@ -1,4 +1,4 @@
-# Liga de Voleibol Valdiviana “L.D.V.V” — gestor de torneos
+# Copa Side Out — Gestor de Torneos de Voleibol
 
 Página única (`public/index.html`) + una función de Netlify (`/api/datos`) que guarda
 los datos en Netlify Blobs. Hay un modo local opcional (`local/`) para trabajar sin Netlify.
